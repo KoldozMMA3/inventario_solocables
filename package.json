@@ -1,0 +1,29 @@
+{
+  "name": "inventario-solocables-forza",
+  "version": "1.0.0",
+  "description": "Sistema web de gestion de stock e inventario de cables para Solo Cables Forza (RUC 20606979771)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "seed": "node --no-warnings src/db/seed.js",
+    "backup": "node --no-warnings src/utils/runBackup.js",
+    "import:csv": "node --no-warnings src/utils/importCatalog.js",
+    "test": "node --no-warnings --test tests/sistema.test.js"
+  },
+  "keywords": [
+    "inventario",
+    "stock",
+    "kardex",
+    "solo-cables-forza",
+    "gestion-de-proyectos"
+  ],
+  "author": "Cristian Edward Carrizales Luna, Leydi Susan Mamani Delgado",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
