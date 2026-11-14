@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solo Cables Forza | Sistema de Gestion de Stock e Inventario</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="login-view" class="login-screen">
+    <div class="login-card">
+      <div class="login-brand">
+        <div class="login-logo-wrap">
+          <img src="/img/logo.jpg" alt="Logo Solo Cables Forza" class="login-logo" />
+        </div>
+        <h1>SOLO CABLES FORZA</h1>
+        <p class="login-ruc">RUC: 20606979771</p>
+        <p class="login-desc">
+          Sistema web de gestion de stock, control de movimientos (Kardex) y reposicion de cables automotrices y maquinaria.
+        </p>
+        <div class="login-meta">
+          <span>Arequipa, Peru</span>
+          <span>Version 1.0</span>
+        </div>
+      </div>
+      <div class="login-form-pane">
+        <h2>Acceso al Sistema</h2>
+        <p class="login-subtitle">Ingrese sus credenciales autorizadas para continuar.</p>
+        <div id="login-error" class="alert-box alert-error hidden"></div>
+        <form id="login-form" autocomplete="off">
+          <div class="form-group">
+            <label for="login-username">Usuario</label>
+            <input id="login-username" name="username" type="text" placeholder="Ej. achacon o operador" required />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Contrasena</label>
+            <input id="login-password" name="password" type="password" placeholder="Ingrese su contrasena" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="btn-login-submit">
+            Iniciar Sesion
+          </button>
+        </form>
+        <p class="login-footer-note">
+          Control de acceso protegido por roles (Administrador / Operador de Almacen).
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div id="app-shell" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <img src="/img/logo.jpg" alt="Solo Cables Forza" class="sidebar-logo" />
+        <div class="sidebar-brand-text">
+          <strong>SOLO CABLES FORZA</strong>
+          <span>RUC 20606979771</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Navegacion principal">
+        <button class="nav-item active" data-view="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+          <span>Panel General</span>
+        </button>
+        <button class="nav-item" data-view="inventario">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          <span>Inventario de Cables</span>
+        </button>
+        <button class="nav-item" data-view="movimientos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+          <span>Movimientos (Kardex)</span>
+        </button>
+        <button class="nav-item" data-view="alertas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>Alertas de Stock</span>
+          <span id="nav-alert-badge" class="nav-badge hidden">0</span>
+        </button>
+        <button class="nav-item admin-only" data-view="reportes">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Reportes</span>
+        </button>
+        <button class="nav-item admin-only" data-view="administracion">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span>Administracion</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-card">
+          <div class="user-name" id="sidebar-user-name">-</div>
+          <div class="user-role-tag" id="sidebar-user-role">-</div>
+        </div>
+        <button id="btn-logout" class="btn btn-outline-light btn-sm btn-full">Cerrar Sesion</button>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Panel General</h2>
+          <p id="page-subtitle" class="topbar-subtitle">Resumen en tiempo real del almacen de Solo Cables Forza</p>
+        </div>
+        <div class="topbar-actions">
+          <button id="topbar-alert-pill" class="alert-pill hidden" data-view-jump="alertas">
+            <span id="topbar-alert-text">0 alertas de reposicion</span>
+          </button>
+          <button id="btn-quick-movement" class="btn btn-primary btn-sm">+ Registrar Movimiento</button>
+        </div>
+      </header>
+
+      <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+      <main class="content">
+        <section id="view-dashboard" class="view-section">
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">Cables Activos en Catalogo</span>
+              <strong class="kpi-value" id="kpi-activos">0</strong>
+              <span class="kpi-note" id="kpi-inactivos-note">0 inactivos</span>
+            </div>
+            <div class="kpi-card kpi-alert" id="kpi-card-alertas">
+              <span class="kpi-label">Alertas de Stock Minimo</span>
+              <strong class="kpi-value" id="kpi-alertas">0</strong>
+              <span class="kpi-note">Articulos por reponer</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Valorizacion de Inventario</span>
+              <strong class="kpi-value" id="kpi-valor">S/ 0.00</strong>
+              <span class="kpi-note">Stock activo valorizado</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Operaciones en Kardex</span>
+              <strong class="kpi-value" id="kpi-movimientos">0</strong>
+              <span class="kpi-note" id="kpi-mov-breakdown">0 entradas / 0 salidas</span>
+            </div>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="card">
+              <div class="card-header"><h3>Existencias por Categoria</h3></div>
+              <div class="card-body" id="dashboard-categories"></div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h3>Alertas Prioritarias de Reposicion</h3>
+                <button class="btn btn-link btn-sm" data-view-jump="alertas">Ver todas</button>
+              </div>
+              <div class="card-body" id="dashboard-alerts"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Ultimos Movimientos Registrados (Kardex)</h3>
+              <button class="btn btn-link btn-sm" data-view-jump="movimientos">Ir al Kardex completo</button>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Fecha y Hora</th><th>Tipo</th><th>Codigo</th><th>Cable</th>
+                    <th class="num">Operado</th><th class="num">Saldo Ant.</th><th class="num">Saldo Nuevo</th><th>Responsable</th>
+                  </tr>
+                </thead>
+                <tbody id="dashboard-recent-movs"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-inventario" class="view-section hidden">
+          <div class="card toolbar-card">
+            <div class="filters-row">
+              <div class="search-box">
+                <input type="text" id="inv-search" placeholder="Buscar por codigo, descripcion, marca, calibre o ubicacion..." />
+              </div>
+              <select id="inv-filter-category"><option value="">Todas las categorias</option></select>
+              <select id="inv-filter-brand"><option value="">Todas las marcas</option></select>
+              <select id="inv-filter-status">
+                <option value="ACTIVO">Solo Activos</option>
+                <option value="INACTIVO">Solo Inactivos</option>
+                <option value="TODOS">Todos los Estados</option>
+              </select>
+              <label class="checkbox-pill">
+                <input type="checkbox" id="inv-filter-alerts" />
+                <span>Solo stock bajo</span>
+              </label>
+              <button id="btn-new-product" class="btn btn-primary">+ Nuevo Cable</button>
+            </div>
+            <div class="toolbar-meta">
+              <span id="inv-count-label">Mostrando 0 productos</span>
+              <span id="inv-latency-label" class="muted-text"></span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Codigo</th><th>Descripcion / Marca</th><th>Categoria</th><th>Calibre y Longitud</th>
+                    <th>Ubicacion (Estante)</th><th class="num">Precio (S/)</th><th class="num">Stock Actual</th>
+                    <th class="num">Minimo</th><th>Estado</th><th class="actions-col">Acciones</th>
+                  </tr>
+                </thead>
+                <tbody id="inv-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-movimientos" class="view-section hidden">
+          <div class="card">
+            <div class="card-header">
+              <h3>Registrar Movimiento de Almacen</h3>
+              <span class="muted-text">Actualizacion atomica de stock con validacion contra saldos negativos</span>
+            </div>
+            <div class="card-body">
+              <div id="mov-form-error" class="alert-box alert-error hidden"></div>
+              <form id="mov-form" class="form-grid-3">
+                <div class="form-group">
+                  <label for="mov-tipo">Tipo de Operacion</label>
+                  <select id="mov-tipo" required>
+                    <option value="ENTRADA">ENTRADA (Compra / Ingreso)</option>
+                    <option value="SALIDA">SALIDA (Venta / Retiro)</option>
+                  </select>
+                </div>
+                <div class="form-group span-2">
+                  <label for="mov-producto">Cable del Catalogo Activo</label>
+                  <select id="mov-producto" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="mov-cantidad">Cantidad</label>
+                  <input id="mov-cantidad" type="number" step="0.01" min="0.01" placeholder="Ej. 5 o 25" required />
+                </div>
+                <div class="form-group">
+                  <label for="mov-unidad">Unidad de Operacion</label>
+                  <select id="mov-unidad" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="mov-referencia">Referencia (Guia / Venta / Taller)</label>
+                  <input id="mov-referencia" type="text" placeholder="Ej. VM-1095 o OC-2026-052" />
+                </div>
+                <div class="form-group span-2">
+                  <label for="mov-observacion">Observacion</label>
+                  <input id="mov-observacion" type="text" placeholder="Detalle breve del ingreso o retiro" />
+                </div>
+                <div class="form-group form-actions-inline">
+                  <button type="submit" class="btn btn-primary btn-full">Guardar Movimiento</button>
+                </div>
+              </form>
+              <div id="mov-preview" class="preview-strip hidden"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Historial Cronologico de Movimientos (Kardex Inmutable)</h3>
+              <div class="inline-filters">
+                <input type="text" id="kardex-search" placeholder="Filtrar codigo u observacion..." />
+                <select id="kardex-tipo">
+                  <option value="">Todos</option>
+                  <option value="ENTRADA">Solo Entradas</option>
+                  <option value="SALIDA">Solo Salidas</option>
+                </select>
+                <input type="date" id="kardex-desde" title="Desde" />
+                <input type="date" id="kardex-hasta" title="Hasta" />
+                <button id="btn-kardex-filter" class="btn btn-secondary btn-sm">Filtrar</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Fecha y Hora</th><th>Tipo</th><th>Cable</th><th class="num">Registrado</th>
+                    <th class="num">Aplicado (Base)</th><th class="num">Saldo Ant.</th><th class="num">Saldo Post.</th>
+                    <th>Referencia / Observacion</th><th>Responsable</th>
+                  </tr>
+                </thead>
+                <tbody id="kardex-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-alertas" class="view-section hidden">
+          <div class="card">
+            <div class="card-header">
+              <h3>Productos en Alerta de Stock Minimo</h3>
+              <span class="muted-text">Articulos cuyo stock actual es menor o igual al umbral configurado</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Codigo</th><th>Descripcion</th><th>Marca / Calibre</th><th>Ubicacion</th>
+                    <th class="num">Stock Actual</th><th class="num">Stock Minimo</th><th class="num">Deficit</th>
+                    <th class="num">Reposicion Sugerida</th><th>Accion</th>
+                  </tr>
+                </thead>
+                <tbody id="alerts-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-reportes" class="view-section hidden">
+          <div class="print-only-header">
+            <h1>SOLO CABLES FORZA - RUC: 20606979771</h1>
+            <p id="print-report-meta">Reporte Operativo de Inventario</p>
+          </div>
+          <div class="card toolbar-card no-print">
+            <div class="tabs-bar">
+              <button class="tab-btn active" data-report-tab="existencias">Existencias Actuales</button>
+              <button class="tab-btn" data-report-tab="reposicion">Productos por Reponer</button>
+              <button class="tab-btn" data-report-tab="movimientos">Historial de Movimientos</button>
+            </div>
+            <div class="report-actions">
+              <div id="report-date-filters" class="inline-filters hidden">
+                <input type="date" id="rep-desde" />
+                <input type="date" id="rep-hasta" />
+                <button id="btn-rep-apply" class="btn btn-secondary btn-sm">Actualizar</button>
+              </div>
+              <button id="btn-export-csv" class="btn btn-secondary btn-sm">Exportar CSV (Excel)</button>
+              <button id="btn-print-report" class="btn btn-primary btn-sm">Imprimir Reporte</button>
+            </div>
+          </div>
+          <div id="report-summary-strip" class="kpi-grid kpi-grid-3"></div>
+          <div class="card"><div class="table-wrap" id="report-table-container"></div></div>
+        </section>
+
+        <section id="view-administracion" class="view-section hidden">
+          <div class="card toolbar-card">
+            <div class="tabs-bar">
+              <button class="tab-btn active" data-admin-tab="usuarios">Usuarios y Roles</button>
+              <button class="tab-btn" data-admin-tab="categorias">Categorias</button>
+              <button class="tab-btn" data-admin-tab="carga">Carga Inicial CSV</button>
+              <button class="tab-btn" data-admin-tab="respaldos">Copias de Seguridad</button>
+            </div>
+          </div>
+
+          <div id="admin-panel-usuarios" class="admin-subpanel">
+            <div class="card">
+              <div class="card-header"><h3>Registrar Nuevo Usuario</h3></div>
+              <div class="card-body">
+                <form id="user-create-form" class="form-grid-4">
+                  <div class="form-group">
+                    <label for="new-user-username">Usuario</label>
+                    <input id="new-user-username" type="text" placeholder="Ej. jquispe" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="new-user-name">Nombre Completo</label>
+                    <input id="new-user-name" type="text" placeholder="Nombres y apellidos" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="new-user-role">Perfil</label>
+                    <select id="new-user-role">
+                      <option value="OPERADOR">OPERADOR (Almacen)</option>
+                      <option value="ADMIN">ADMIN (Administracion)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="new-user-password">Contrasena</label>
+                    <input id="new-user-password" type="password" minlength="6" placeholder="Minimo 6 caracteres" required />
+                  </div>
+                  <div class="form-group span-4">
+                    <button type="submit" class="btn btn-primary btn-sm">Crear Cuenta</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header"><h3>Cuentas Registradas</h3></div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr><th>Usuario</th><th>Nombre Completo</th><th>Rol</th><th>Estado</th><th>Ultimo Acceso</th><th>Accion</th></tr>
+                  </thead>
+                  <tbody id="admin-users-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div id="admin-panel-categorias" class="admin-subpanel hidden">
+            <div class="card">
+              <div class="card-header"><h3>Agregar Categoria de Cable</h3></div>
+              <div class="card-body">
+                <form id="category-create-form" class="form-grid-3">
+                  <div class="form-group">
+                    <label for="new-cat-name">Nombre de Categoria</label>
+                    <input id="new-cat-name" type="text" placeholder="Ej. Cable de Freno Hidraulico" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="new-cat-desc">Descripcion</label>
+                    <input id="new-cat-desc" type="text" placeholder="Descripcion breve" />
+                  </div>
+                  <div class="form-group form-actions-inline">
+                    <button type="submit" class="btn btn-primary btn-full">Agregar Categoria</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header"><h3>Categorias Vigentes</h3></div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Categoria</th><th>Descripcion</th><th class="num">Cables Activos</th></tr></thead>
+                  <tbody id="admin-categories-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div id="admin-panel-carga" class="admin-subpanel hidden">
+            <div class="card">
+              <div class="card-header"><h3>Importacion de Catalogo Depurado (Plantilla CSV / Excel)</h3></div>
+              <div class="card-body">
+                <p class="muted-text mb-12">
+                  Columnas requeridas: codigo, descripcion, categoria, marca, calibre_medida, longitud, unidad_venta, precio_unitario, stock_actual, stock_minimo, ubicacion, estado.
+                </p>
+                <div class="form-group">
+                  <label for="csv-file-input">Seleccionar archivo .csv</label>
+                  <input type="file" id="csv-file-input" accept=".csv,text/csv" />
+                </div>
+                <div class="form-group">
+                  <label for="csv-textarea">Contenido CSV (vista previa o pegado directo)</label>
+                  <textarea id="csv-textarea" rows="7" placeholder="codigo,descripcion,categoria,marca,calibre_medida,longitud,unidad_venta,precio_unitario,stock_actual,stock_minimo,ubicacion,estado"></textarea>
+                </div>
+                <div class="button-row">
+                  <button id="btn-csv-dryrun" class="btn btn-secondary">Validar sin Guardar</button>
+                  <button id="btn-csv-import" class="btn btn-primary">Importar al Catalogo</button>
+                </div>
+                <div id="csv-result-box" class="alert-box hidden mt-12"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="admin-panel-respaldos" class="admin-subpanel hidden">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h3>Copias de Seguridad de la Base de Datos</h3>
+                  <span class="muted-text">Respaldo automatico diario activo y ejecucion manual bajo demanda</span>
+                </div>
+                <button id="btn-run-backup" class="btn btn-primary btn-sm">Generar Respaldo Ahora</button>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr><th>Archivo</th><th>Tipo</th><th class="num">Tamano</th><th>Estado</th><th>Fecha y Hora</th><th>Observacion</th><th>Descarga</th></tr>
+                  </thead>
+                  <tbody id="admin-backups-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="modal-product" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-box modal-lg">
+      <div class="modal-header">
+        <h3 id="modal-product-title">Registrar Nuevo Cable</h3>
+        <button class="modal-close" data-close-modal="modal-product" aria-label="Cerrar">&times;</button>
+      </div>
+      <form id="product-form">
+        <input type="hidden" id="prod-id" />
+        <div class="modal-body">
+          <div id="prod-form-error" class="alert-box alert-error hidden"></div>
+          <div class="form-grid-3">
+            <div class="form-group">
+              <label for="prod-codigo">1. Codigo *</label>
+              <input id="prod-codigo" type="text" placeholder="Ej. SCF-ACE-010" required />
+            </div>
+            <div class="form-group span-2">
+              <label for="prod-descripcion">2. Descripcion Tecnica *</label>
+              <input id="prod-descripcion" type="text" placeholder="Ej. Cable de acelerador Toyota Hilux 2.8" required />
+            </div>
+            <div class="form-group">
+              <label for="prod-categoria">3. Tipo de Cable / Categoria *</label>
+              <select id="prod-categoria" required></select>
+            </div>
+            <div class="form-group">
+              <label for="prod-marca">4. Marca *</label>
+              <input id="prod-marca" type="text" placeholder="Ej. Toyota, Nissan, CAT" required />
+            </div>
+            <div class="form-group">
+              <label for="prod-calibre">5. Calibre o Medida *</label>
+              <input id="prod-calibre" type="text" placeholder="Ej. 2.0 mm acero trenzado" required />
+            </div>
+            <div class="form-group">
+              <label for="prod-longitud">6. Longitud (m) *</label>
+              <input id="prod-longitud" type="number" step="0.01" min="0.01" placeholder="Ej. 1.85 o 100" required />
+            </div>
+            <div class="form-group">
+              <label for="prod-unidad">7. Unidad de Venta *</label>
+              <select id="prod-unidad" required>
+                <option value="UNIDAD">UNIDAD</option>
+                <option value="METRO">METRO</option>
+                <option value="BOBINA">BOBINA</option>
+                <option value="ROLLO">ROLLO</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="prod-precio">8. Precio Unitario (S/) *</label>
+              <input id="prod-precio" type="number" step="0.01" min="0" placeholder="0.00" required />
+            </div>
+            <div class="form-group">
+              <label for="prod-stock">9. Stock Actual *</label>
+              <input id="prod-stock" type="number" step="0.01" min="0" placeholder="0" required />
+            </div>
+            <div class="form-group">
+              <label for="prod-minimo">10. Stock Minimo *</label>
+              <input id="prod-minimo" type="number" step="0.01" min="0" placeholder="5" required />
+            </div>
+            <div class="form-group">
+              <label for="prod-ubicacion">11. Ubicacion en Estante (SCC-001) *</label>
+              <input id="prod-ubicacion" type="text" placeholder="Ej. Pasillo A - Estante 02 - N1" required />
+            </div>
+            <div class="form-group">
+              <label for="prod-estado">12. Estado *</label>
+              <select id="prod-estado" required>
+                <option value="ACTIVO">ACTIVO</option>
+                <option value="INACTIVO">INACTIVO</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-close-modal="modal-product">Cancelar</button>
+          <button type="submit" class="btn btn-primary" id="btn-save-product">Guardar Ficha</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="modal-quick-mov" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-qmov-title">Registrar Movimiento</h3>
+        <button class="modal-close" data-close-modal="modal-quick-mov" aria-label="Cerrar">&times;</button>
+      </div>
+      <form id="qmov-form">
+        <input type="hidden" id="qmov-producto-id" />
+        <input type="hidden" id="qmov-tipo" />
+        <div class="modal-body">
+          <div id="qmov-error" class="alert-box alert-error hidden"></div>
+          <div id="qmov-summary" class="info-banner"></div>
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="qmov-cantidad">Cantidad *</label>
+              <input id="qmov-cantidad" type="number" step="0.01" min="0.01" required />
+            </div>
+            <div class="form-group">
+              <label for="qmov-unidad">Unidad *</label>
+              <select id="qmov-unidad" required></select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="qmov-referencia">Referencia (opcional)</label>
+            <input id="qmov-referencia" type="text" placeholder="Ej. Venta Mostrador / Guia #054" />
+          </div>
+          <div class="form-group">
+            <label for="qmov-observacion">Observacion (opcional)</label>
+            <input id="qmov-observacion" type="text" placeholder="Motivo del movimiento" />
+          </div>
+          <div id="qmov-preview" class="preview-strip hidden"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-close-modal="modal-quick-mov">Cancelar</button>
+          <button type="submit" class="btn btn-primary" id="btn-qmov-submit">Confirmar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
