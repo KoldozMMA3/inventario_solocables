@@ -466,3 +466,11 @@ input:focus, select:focus, textarea:focus {
   .print-only-header { display: block; margin-bottom: 14px; border-bottom: 2px solid #0f2744; padding-bottom: 8px; }
   .print-only-header h1 { font-size: 16px; color: #0f2744; }
 }
+/* Ajustes finos de filtros horizontales y acciones compactas (QA Fase 4) */
+.filters-row select { width: auto; min-width: 155px; }
+.inline-filters input[type="text"] { width: 210px; }
+.inline-filters select { width: auto; min-width: 130px; }
+.inline-filters input[type="date"] { width: 142px; }
+.data-table thead th { padding: 9px 10px; }
+.data-table tbody td { padding: 8px 10px; font-size: 12.5px; }
+.actions-cell { display: grid; grid-template-columns: repeat(2, auto); gap: 4px; }
