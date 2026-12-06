@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: inventario-solo-cables-forza
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22.14.0"
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_TTL_HOURS
+        value: "12"
+      - key: AUTO_BACKUP_INTERVAL_HOURS
+        value: "24"
