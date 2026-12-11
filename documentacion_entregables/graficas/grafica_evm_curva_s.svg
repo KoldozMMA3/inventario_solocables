@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" style="font-family:Segoe UI,Arial,sans-serif;background:#ffffff">
+  <rect width="680" height="350" fill="#ffffff" stroke="#dce3ec"/>
+  <text x="340" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0f2744">Curva S - Gestion del Valor Ganado (EVM en Soles PEN)</text>
+  <line x1="75" y1="270" x2="640" y2="270" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="75" y1="55" x2="75" y2="270" stroke="#94a3b8" stroke-width="1.2"/>
+  <g font-size="11" fill="#64748b" text-anchor="end">
+    <text x="67" y="274">S/ 0</text><text x="67" y="220">S/ 200</text><text x="67" y="166">S/ 400</text><text x="67" y="112">S/ 600</text><text x="67" y="59">S/ 800</text>
+  </g>
+  <g stroke="#e2e8f0" stroke-dasharray="3,3">
+    <line x1="75" y1="216" x2="640" y2="216"/><line x1="75" y1="162" x2="640" y2="162"/><line x1="75" y1="108" x2="640" y2="108"/><line x1="75" y1="55" x2="640" y2="55"/>
+  </g>
+  <!-- Eje X: Inicio(90), H1(178), H2(266), S2(354), H3(442), H4(530), H6(618) -->
+  <!-- Y = 270 - (val/800)*215 -->
+  <!-- PV: 0, 100(243), 200(216), 380(168), 500(135.6), 580(114), 700(81.9) -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6,4" points="90,270 178,243 266,216 354,168 442,135.6 530,114 618,81.9"/>
+  <!-- EV: 0, 100(243), 200(216), 358(173.8), 500(135.6), 580(114), 700(81.9) -->
+  <polyline fill="none" stroke="#15803d" stroke-width="3" points="90,270 178,243 266,216 354,173.8 442,135.6 530,114 618,81.9"/>
+  <!-- AC interno: 0, 100(243), 200(216), 390(165.2), 532(127), 612(105.5), 732(73.3) -->
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="90,270 178,243 266,216 354,165.2 442,127 530,105.5 618,73.3"/>
+  <g fill="#0f2744" font-size="10.5" text-anchor="middle">
+    <text x="90" y="288">01/09</text><text x="178" y="288">Hito 1</text><text x="266" y="288">Hito 2</text>
+    <text x="354" y="288">Corte S2</text><text x="442" y="288">Hito 3</text><text x="530" y="288">Hito 4</text><text x="618" y="288">Hito 6</text>
+  </g>
+  <text x="618" y="66" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">AC interno: S/ 732 (+S/ 32 HU-06)</text>
+  <text x="612" y="96" text-anchor="end" font-size="10.5" font-weight="700" fill="#15803d">EV = PV = S/ 700 (Precio Fijo)</text>
+  <line x1="90" y1="322" x2="115" y2="322" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6,4"/><text x="122" y="326" font-size="11" fill="#334155">PV (Valor Planificado)</text>
+  <line x1="270" y1="322" x2="295" y2="322" stroke="#15803d" stroke-width="3"/><text x="302" y="326" font-size="11" fill="#334155">EV (Valor Ganado)</text>
+  <line x1="430" y1="322" x2="455" y2="322" stroke="#dc2626" stroke-width="2.2"/><text x="462" y="326" font-size="11" fill="#334155">AC Esfuerzo Interno (absorbido)</text>
+</svg>

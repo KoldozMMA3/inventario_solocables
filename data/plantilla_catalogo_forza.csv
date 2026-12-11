@@ -1,0 +1,31 @@
+codigo,descripcion,categoria,marca,calibre_medida,longitud,unidad_venta,precio_unitario,stock_actual,stock_minimo,ubicacion,estado
+SCF-ACE-001,Cable de acelerador Toyota Hilux 2.5/3.0 2005-2015,Cable de Acelerador,Toyota,2.0 mm acero trenzado,1.85,UNIDAD,48.00,18,6,Pasillo A - Estante 01 - N1,ACTIVO
+SCF-ACE-002,Cable de acelerador Toyota Yaris 1.3/1.5 2006-2013,Cable de Acelerador,Toyota,1.8 mm acero flexible,1.55,UNIDAD,42.00,4,6,Pasillo A - Estante 01 - N1,ACTIVO
+SCF-ACE-003,Cable de acelerador Nissan Frontier D22 2.4/3.0,Cable de Acelerador,Nissan,2.0 mm forro teflon,1.90,UNIDAD,52.00,14,5,Pasillo A - Estante 01 - N2,ACTIVO
+SCF-ACE-004,Cable de acelerador Hyundai H100 Porter Diesel,Cable de Acelerador,Hyundai,2.2 mm reforzado,2.10,UNIDAD,55.00,11,5,Pasillo A - Estante 01 - N2,ACTIVO
+SCF-ACE-005,Cable de acelerador Mitsubishi L200 Triton 2.5,Cable de Acelerador,Mitsubishi,2.0 mm acero inox,1.95,UNIDAD,58.00,3,5,Pasillo A - Estante 01 - N3,ACTIVO
+SCF-ACE-006,Cable de acelerador Maquinaria CAT 416E/420E,Cable de Acelerador,CAT,3.0 mm alta carga,2.80,UNIDAD,135.00,7,3,Pasillo A - Estante 02 - N1,ACTIVO
+SCF-EMB-001,Cable de embrague Toyota Corolla 1.6 1998-2004,Cable de Embrague,Toyota,3.0 mm espiral acero,1.65,UNIDAD,65.00,12,5,Pasillo A - Estante 03 - N1,ACTIVO
+SCF-EMB-002,Cable de embrague Nissan Sentra B13/B14,Cable de Embrague,Nissan,2.8 mm acero trenzado,1.50,UNIDAD,58.00,16,6,Pasillo A - Estante 03 - N1,ACTIVO
+SCF-EMB-003,Cable de embrague Hyundai Accent 1.5 2000-2006,Cable de Embrague,Hyundai,2.8 mm funda PVC,1.45,UNIDAD,54.00,5,5,Pasillo A - Estante 03 - N2,ACTIVO
+SCF-EMB-004,Cable de embrague Mazda BT-50 2.5 Diesel,Cable de Embrague,Mazda,3.2 mm reforzado,1.75,UNIDAD,78.00,9,4,Pasillo A - Estante 03 - N2,ACTIVO
+SCF-EMB-005,Cable de embrague Mitsubishi Canter Fuso,Cable de Embrague,Mitsubishi,3.5 mm servicio pesado,2.40,UNIDAD,115.00,8,3,Pasillo A - Estante 03 - N3,ACTIVO
+SCF-FRN-001,Cable de freno de mano posterior der. Toyota Hilux Vigo,Cable de Freno de Mano,Toyota,3.2 mm galvanizado,2.15,UNIDAD,74.00,15,5,Pasillo B - Estante 01 - N1,ACTIVO
+SCF-FRN-002,Cable de freno de mano posterior izq. Toyota Hilux Vigo,Cable de Freno de Mano,Toyota,3.2 mm galvanizado,2.10,UNIDAD,74.00,14,5,Pasillo B - Estante 01 - N1,ACTIVO
+SCF-FRN-003,Cable de freno de mano Nissan Navara NP300,Cable de Freno de Mano,Nissan,3.2 mm revestido PVC,2.25,UNIDAD,82.00,4,5,Pasillo B - Estante 01 - N2,ACTIVO
+SCF-FRN-004,Cable de freno de mano Hyundai Tucson 2010-2016,Cable de Freno de Mano,Hyundai,3.0 mm acero trenzado,1.90,UNIDAD,68.00,10,4,Pasillo B - Estante 01 - N2,ACTIVO
+SCF-FRN-005,Cable de freno de estacionamiento CAT 320D,Cable de Freno de Mano,CAT,4.0 mm alta tension,3.10,UNIDAD,185.00,5,2,Pasillo B - Estante 02 - N1,ACTIVO
+SCF-SEL-001,Cable selector de cambios Toyota Probox/Succeed,Cable Selector de Cambios,Toyota,4.0 mm doble nucleo,1.70,UNIDAD,145.00,9,4,Pasillo B - Estante 03 - N1,ACTIVO
+SCF-SEL-002,Cable selector de cambios Hyundai Accent/Rio 2012-2018,Cable Selector de Cambios,Hyundai,4.0 mm teflonado,1.60,UNIDAD,155.00,3,4,Pasillo B - Estante 03 - N1,ACTIVO
+SCF-SEL-003,Cable selector de cambios Mazda 3 2009-2014,Cable Selector de Cambios,Mazda,3.8 mm flexible,1.65,UNIDAD,162.00,6,3,Pasillo B - Estante 03 - N2,ACTIVO
+SCF-VEL-001,Cable de velocimetro Toyota Hiace 2L/3L,Cable de Velocimetro,Toyota,2.5 mm alma cuadrada,2.30,UNIDAD,45.00,13,5,Pasillo B - Estante 04 - N1,ACTIVO
+SCF-VEL-002,Cable de velocimetro Nissan Urvan E24/E25,Cable de Velocimetro,Nissan,2.5 mm alma cuadrada,2.45,UNIDAD,49.00,10,4,Pasillo B - Estante 04 - N1,ACTIVO
+SCF-CAP-001,Cable apertura de capo Toyota Corolla 2008-2014,Cable de Capo y Maletera,Toyota,1.8 mm acero simple,1.80,UNIDAD,36.00,17,5,Pasillo C - Estante 01 - N1,ACTIVO
+SCF-CAP-002,Cable apertura de capo y maletera Nissan Tiida,Cable de Capo y Maletera,Nissan,1.8 mm doble tiro,3.40,UNIDAD,55.00,8,4,Pasillo C - Estante 01 - N1,ACTIVO
+SCF-ELC-001,Cable electrico automotriz GPT rojo 14 AWG,Cable Electrico Automotriz,Indeco Automotriz,14 AWG cobre puro,100,METRO,2.20,240,80,Zona Bobinas - Rack 01,ACTIVO
+SCF-ELC-002,Cable electrico automotriz GPT negro 12 AWG,Cable Electrico Automotriz,Indeco Automotriz,12 AWG cobre puro,100,METRO,3.10,65,80,Zona Bobinas - Rack 01,ACTIVO
+SCF-ELC-003,Bobina cable electrico automotriz 16 AWG multicolor x100m,Cable Electrico Automotriz,Forza Fabricacion,16 AWG PVC 105C,100,BOBINA,145.00,6.5,3,Zona Bobinas - Rack 02,ACTIVO
+SCF-PIO-001,Piola de acero galvanizado 2.0 mm 7x7 por metro,Piola y Funda por Metraje,Forza Fabricacion,2.0 mm 7x7 galvanizado,100,METRO,2.80,185,60,Zona Bobinas - Rack 03,ACTIVO
+SCF-PIO-002,Funda externa espiral teflonada 6.0 mm rollo x50m,Piola y Funda por Metraje,Forza Fabricacion,6.0 mm con alma teflon,50,ROLLO,160.00,4,3,Zona Bobinas - Rack 03,ACTIVO
+SCF-PIO-003,Bobina piola de acero inoxidable 3.0 mm x100m,Piola y Funda por Metraje,Forza Fabricacion,3.0 mm 7x19 inoxidable,100,BOBINA,340.00,2,2.5,Zona Bobinas - Rack 04,ACTIVO
+SCF-DES-001,Cable de acelerador Nissan Sunny B11 (descontinuado),Cable de Acelerador,Nissan,1.8 mm acero simple,1.40,UNIDAD,35.00,2,2,Pasillo C - Estante 04 - Archivo,INACTIVO
