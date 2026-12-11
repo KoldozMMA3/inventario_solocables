@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" style="font-family:Segoe UI,Arial,sans-serif;background:#ffffff">
+  <rect width="680" height="310" fill="#ffffff" stroke="#dce3ec"/>
+  <text x="340" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0f2744">Impacto Operativo en Almacen: Control Manual vs Sistema Web</text>
+  <!-- Metrica 1 -->
+  <text x="30" y="75" font-size="12" font-weight="600" fill="#1e293b">Tiempo consulta de cable en mostrador (seg.)</text>
+  <rect x="30" y="84" width="540" height="22" rx="3" fill="#cbd5e1"/><text x="578" y="100" font-size="11.5" font-weight="600" fill="#475569">180 s</text>
+  <rect x="30" y="110" width="8" height="22" rx="3" fill="#0f2744"/><text x="46" y="126" font-size="11.5" font-weight="700" fill="#0f2744">1.2 s (-99.3%)</text>
+  <!-- Metrica 2 -->
+  <text x="30" y="162" font-size="12" font-weight="600" fill="#1e293b">Desfases de conteo detectados por quincena</text>
+  <rect x="30" y="171" width="380" height="22" rx="3" fill="#cbd5e1"/><text x="418" y="187" font-size="11.5" font-weight="600" fill="#475569">7 errores</text>
+  <rect x="30" y="197" width="6" height="22" rx="3" fill="#15803d"/><text x="44" y="213" font-size="11.5" font-weight="700" fill="#15803d">0 errores (-100%)</text>
+  <!-- Metrica 3 -->
+  <text x="30" y="246" font-size="12" font-weight="600" fill="#1e293b">Deteccion de quiebres de stock (dias de aviso anticipado)</text>
+  <rect x="30" y="255" width="30" height="20" rx="3" fill="#cbd5e1"/><text x="68" y="270" font-size="11.5" fill="#475569">0 dias (al agotarse)</text>
+  <rect x="235" y="255" width="185" height="20" rx="3" fill="#1d4ed8"/><text x="428" y="270" font-size="11.5" font-weight="700" fill="#1d4ed8">Alerta automatica en tiempo real</text>
+  <!-- Leyenda -->
+  <rect x="210" y="287" width="12" height="12" fill="#cbd5e1"/><text x="228" y="297" font-size="11" fill="#475569">Antes (Cuadernos manuales)</text>
+  <rect x="405" y="287" width="12" height="12" fill="#0f2744"/><text x="423" y="297" font-size="11" fill="#0f2744">Despues (Sistema Forza v1.0)</text>
+</svg>
