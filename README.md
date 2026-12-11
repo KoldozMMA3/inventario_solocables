@@ -58,9 +58,8 @@ inventario_solocables/
 │   ├── VISUAL_SISTEMA.md               # Recorrido visual del sistema con capturas reales
 │   └── img/                            # Logo, tablero ClickUp y capturas de pantalla
 ├── documentacion_entregables/
-│   ├── Manual_de_Usuario_Detallado_Solo_Cables_Forza.pdf
+│   ├── pdf/                            # Entregables formales firmados y manual de usuario (.pdf)
 │   ├── excel/                          # Matrices de cierre, QA, auditoria EVM y actas (.xlsx)
-│   ├── markdown/                       # Entregables de gestion, QA, transferencia y cierre (.md)
 │   └── graficas/                       # Graficas estadisticas del proyecto (.svg)
 ├── public/
 │   ├── index.html                      # Interfaz web responsiva (6 vistas)
@@ -149,6 +148,6 @@ El desarrollo se organizo siguiendo el flujo definido en la EDT 3.1:
 ## Documentacion y Evidencia Visual
 
 - Recorrido visual completo con capturas del sistema: [docs/VISUAL_SISTEMA.md](docs/VISUAL_SISTEMA.md)
-- Entregables de verificacion, transferencia, lecciones aprendidas e informe final (Markdown): [documentacion_entregables/markdown/](documentacion_entregables/markdown/)
+- Entregables formales firmados (Verificacion QA, Transferencia, Lecciones Aprendidas, Informe Final, Actas y Bitacora en PDF): [documentacion_entregables/pdf/](documentacion_entregables/pdf/)
 - Matrices de cierre en Microsoft Excel: [documentacion_entregables/excel/Matrices_Cierre_Solo_Cables_Forza.xlsx](documentacion_entregables/excel/Matrices_Cierre_Solo_Cables_Forza.xlsx)
-- Manual de usuario ilustrado (PDF): [documentacion_entregables/Manual_de_Usuario_Detallado_Solo_Cables_Forza.pdf](documentacion_entregables/Manual_de_Usuario_Detallado_Solo_Cables_Forza.pdf)
+- Manual de usuario ilustrado (PDF): [documentacion_entregables/pdf/Manual_de_Usuario_Detallado_Solo_Cables_Forza.pdf](documentacion_entregables/pdf/Manual_de_Usuario_Detallado_Solo_Cables_Forza.pdf)
