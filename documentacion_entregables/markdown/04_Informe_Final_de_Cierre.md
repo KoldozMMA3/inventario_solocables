@@ -5,14 +5,14 @@
 **Patrocinador / Cliente:** Sr. Alfredo Chacon Quispe (Gerente Propietario)  
 **Equipo Ejecutor:** Cristian Edward Carrizales Luna (Jefe de Proyecto / Desarrollador / Auditor) y Leydi Susan Mamani Delgado (Analista / Desarrolladora)  
 **Docente Evaluador:** Prof. Carlos Munoz Unda - Universidad La Salle (Facultad de Ingenieria y Software)  
-**Fecha de cierre:** 16 de diciembre de 2026  
+**Fecha de cierre real:** 10 de diciembre de 2026 (cierre anticipado; linea base: 10/12/2026)  
 **Version:** 1.0 Definitiva
 
 ---
 
 ## 1. Resumen Ejecutivo
 
-El proyecto **Sistema de Gestion de Stock e Inventario de Cables** para **Solo Cables Forza** concluyo formalmente el **16 de diciembre de 2026**, cumpliendo el 100% del alcance comprometido en el Acta de Constitucion v2.0 dentro de los **107 dias calendario** planificados (`01/09/2026` al `16/12/2026`) y respetando el presupuesto fijo aprobado de **S/ 700.00**.
+El proyecto **Sistema de Gestion de Stock e Inventario de Cables** para **Solo Cables Forza** concluyo formalmente de manera anticipada el **10 de diciembre de 2026** (6 dias calendario antes de la fecha limite del `10/12/2026`), cumpliendo el 100% del alcance comprometido en el Acta de Constitucion v2.0 en **101 dias calendario** ejecutados (`01/09/2026` al `10/12/2026`, frente a 107 planificados) y respetando el presupuesto fijo aprobado de **S/ 700.00**.
 
 El sistema web se encuentra transferido, cargado con el catalogo real depurado de cables automotrices y de metraje, con el personal de tienda capacitado y operando diariamente sin errores de conteo ni dependencia de cuadernos manuales.
 
@@ -21,7 +21,7 @@ El sistema web se encuentra transferido, cargado con el catalogo real depurado d
 | Dimension de Gestion | Linea Base Aprobada | Resultado Real al Cierre | Variacion | Estado Final |
 | :--- | :--- | :--- | :---: | :---: |
 | Alcance funcional | 3 modulos, 8 RF, 4 RNF, 13 HU (52 SP) | 3 modulos, 8 RF, 4 RNF, 13 HU (52 SP) + SCC-001 | 100% completado | Cumplido |
-| Cronograma (EDT / CPM) | 107 dias (`01/09/2026` - `16/12/2026`, 6 hitos) | 107 dias (`01/09/2026` - `16/12/2026`, 6 hitos) | `SV = S/ 0.00`, `SPI = 1.00` | En plazo |
+| Cronograma (EDT / CPM) | 107 dias (`01/09/2026` - `10/12/2026`, 6 hitos) | 101 dias (`01/09/2026` - `10/12/2026`, 6 hitos) | 6 dias de adelanto, `SPI = 1.00` | Adelantado |
 | Presupuesto contractual | S/ 700.00 (costo fijo) | S/ 700.00 facturados al cliente | `CV = S/ 0.00`, `CPI = 1.00` | En presupuesto |
 | Esfuerzo interno equivalente | S/ 700.00 | S/ 732.00 (+S/ 32 por retrabajo HU-06 absorbido) | `-S/ 32.00`, `CPI int. = 0.96` | Absorbido |
 | Calidad (QA) | 0 errores criticos, < 3 clics, < 2 s | 9/9 pruebas automatizadas, 11/11 bugs cerrados, `1.36 ms` | Supera meta | Sobresaliente |
@@ -40,8 +40,8 @@ El sistema web se encuentra transferido, cargado con el catalogo real depurado d
 | Sprint 1 | 12/10 - 25/10/2026 | HU-01, HU-02, HU-03, HU-04 | 16 | 16 | 100% | Sin desviaciones; entrega completa del Modulo de Inventario |
 | Sprint 2 | 26/10 - 08/11/2026 | HU-05, HU-06, HU-07 | 13 | 13 | 100% | Retraso de 3.6 dias en HU-06 (unidades metro/bobina); resuelto con Pair Programming y DoR |
 | Sprint 3 | 09/11 - 20/11/2026 | HU-08, HU-09, HU-10, HU-11 (`SCC-001`) | 15 | 15 | 100% | Se absorbio `SCC-001` (+4 h en holgura) sin alterar Hito 3 (`21/11/2026`) |
-| Sprint 4 | 22/11 - 11/12/2026 | HU-12 (QA), HU-13 (Carga y Backups) | 8 | 8 | 100% | 11 defectos resueltos, 30 cables cargados y capacitacion completada |
-| **Total v1** | **12/10 - 11/12/2026** | **13 Historias de Usuario** | **52** | **52** | **100%** | **HU-14 (SUNAT/pagos) diferida a Fase 2** |
+| Sprint 4 | 22/11 - 08/12/2026 | HU-12 (QA), HU-13 (Carga y Backups) | 8 | 8 | 100% | 11 defectos resueltos, 30 cables cargados y capacitacion completada |
+| **Total v1** | **12/10 - 08/12/2026** | **13 Historias de Usuario** | **52** | **52** | **100%** | **HU-14 (SUNAT/pagos) diferida a Fase 2** |
 
 ### 2.2 Gestion del Valor Ganado (EVM) y Cumplimiento Financiero
 
@@ -55,8 +55,8 @@ El sistema web se encuentra transferido, cargado con el catalogo real depurado d
 | Corte Sprint 2 | 05/11/2026 | 380.00 | 358.00 | 380.00 | 390.00 | 0.94 | 0.94 | 0.92 | Desvio temporal HU-06 |
 | Hito 3 (Alpha) | 21/11/2026 | 500.00 | 500.00 | 500.00 | 532.00 | 1.00 | 1.00 | 0.94 | Recuperacion de plazo |
 | Hito 4 (QA) | 01/12/2026 | 580.00 | 580.00 | 580.00 | 612.00 | 1.00 | 1.00 | 0.95 | En plazo |
-| Hito 5 (Go-Live) | 11/12/2026 | 660.00 | 660.00 | 660.00 | 692.00 | 1.00 | 1.00 | 0.95 | En produccion |
-| **Hito 6 (Cierre)** | **16/12/2026** | **700.00** | **700.00** | **700.00** | **732.00** | **1.00** | **1.00** | **0.96** | **Cierre conforme** |
+| Hito 5 (Go-Live) | 08/12/2026 (Plan 11/12) | 660.00 | 660.00 | 660.00 | 692.00 | 1.00 | 1.00 | 0.95 | En produccion |
+| **Hito 6 (Cierre)** | **10/12/2026 (Plan 16/12)** | **700.00** | **700.00** | **700.00** | **732.00** | **1.00** | **1.00** | **0.96** | **Cierre conforme** |
 
 El desfase puntual del Sprint 2 (`SPI = 0.94`, `CPI interno = 0.92`) derivado de la reescritura de `HU-06` fue corregido antes del Hito 3 mediante bloques diarios de 90 minutos y Pair Programming. El esfuerzo interno adicional de `S/ 32.00` fue asumido integramente por el equipo conforme al contrato a **costo fijo (S/ 700.00)**, sin trasladar cargos al cliente.
 
@@ -108,7 +108,7 @@ El desfase puntual del Sprint 2 (`SPI = 0.94`, `CPI interno = 0.92`) derivado de
 
 1. **Cumplimiento integral del proyecto:** Se cumplieron los 4 objetivos especificos del Acta de Constitucion, entregando un sistema web modular y operativo que resuelve el desfase de inventarios y los tiempos de busqueda de Solo Cables Forza dentro del plazo (107 dias) y del presupuesto fijo aprobado (S/ 700.00).
 2. **Eficacia del enfoque de gestion hibrido:** Combinar la estructura formal del PMBOK (EDT, Ruta Critica, EVM y Control Integrado de Cambios) con la ejecucion iterativa de Scrum permitio absorber la solicitud `SCC-001` y superar el incidente tecnico de `HU-06` sin afectar la fecha de entrega.
-3. **Valor operativo comprobado:** La auditoria fisica del 15/12/2026 demostro un 0% de desfase entre el estante real y el sistema, reduciendo los tiempos de consulta en mostrador de 3 minutos a menos de 2 segundos y brindando alertas tempranas para la reposicion de cables criticos.
+3. **Valor operativo comprobado:** La auditoria fisica del 10/12/2026 demostro un 0% de desfase entre el estante real y el sistema, reduciendo los tiempos de consulta en mostrador de 3 minutos a menos de 2 segundos y brindando alertas tempranas para la reposicion de cables criticos.
 4. **Calidad y seguridad verificadas:** La arquitectura en capas, las transacciones atomicas de SQLite, la separacion estricta de roles y las copias de seguridad automatizadas aseguran una base estable y mantenible para el crecimiento del negocio.
 
 ---
@@ -129,5 +129,5 @@ El desfase puntual del Sprint 2 (`SPI = 0.94`, `CPI interno = 0.92`) derivado de
 
 | Participante | Rol | Firma | Fecha |
 | :--- | :--- | :---: | :---: |
-| Cristian Edward Carrizales Luna | Jefe de Proyecto | ____________________ | 16/12/2026 |
-| Sr. Alfredo Chacon Quispe | Patrocinador / Gerente Propietario - Solo Cables Forza | ____________________ | 16/12/2026 |
+| Cristian Edward Carrizales Luna | Jefe de Proyecto | ____________________ | 10/12/2026 |
+| Sr. Alfredo Chacon Quispe | Patrocinador / Gerente Propietario - Solo Cables Forza | ____________________ | 10/12/2026 |

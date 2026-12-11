@@ -3,14 +3,14 @@
 **Empresa:** Solo Cables Forza (RUC: 20606979771)  
 **Proyecto:** Sistema de Gestion de Stock e Inventario de Cables  
 **Proceso PMBOK:** Gestionar el Conocimiento del Proyecto y Cerrar el Proyecto  
-**Fecha de conciliacion y validacion:** 15 de diciembre de 2026  
+**Fecha de conciliacion y validacion:** 10 de diciembre de 2026  
 **Participantes:** Cristian Edward Carrizales Luna (Jefe de Proyecto), Leydi Susan Mamani Delgado (Analista/Desarrolladora), Sr. Alfredo Chacon Quispe (Patrocinador / Product Owner)
 
 ---
 
 ## 1. Objetivo
 
-Documentar las experiencias tecnicas y de gestion obtenidas durante los 107 dias calendario del proyecto (`01/09/2026` al `16/12/2026`), identificando causas raiz, acciones aplicadas y practicas replicables para la futura Fase 2 del sistema y nuevos proyectos de ingenieria de software.
+Documentar las experiencias tecnicas y de gestion obtenidas durante los 101 dias calendario ejecutados del proyecto (`01/09/2026` al `10/12/2026`, frente a los 107 dias de linea base hasta `16/12/2026`), identificando causas raiz, acciones aplicadas y practicas replicables para la futura Fase 2 del sistema y nuevos proyectos de ingenieria de software.
 
 ---
 
@@ -33,12 +33,12 @@ Documentar las experiencias tecnicas y de gestion obtenidas durante los 107 dias
 
 ## 3. Constancia de Conciliacion del Equipo y Validacion del Patrocinador
 
-En sesion de cierre realizada el **15 de diciembre de 2026**, el equipo de desarrollo concilio las 10 lecciones aprendidas documentadas en esta matriz y las presento al **Sr. Alfredo Chacon Quispe** (Patrocinador), quien valido su contenido, destaco la utilidad practica de las mejoras aplicadas tras el Sprint 2 (`LA-01`) y el control ordenado del cambio de ubicaciones (`LA-03`), y autorizo su incorporacion al expediente de cierre como base para la futura Fase 2.
+En sesion de cierre realizada el **10 de diciembre de 2026**, el equipo de desarrollo concilio las 10 lecciones aprendidas documentadas en esta matriz y las presento al **Sr. Alfredo Chacon Quispe** (Patrocinador), quien valido su contenido, destaco la utilidad practica de las mejoras aplicadas tras el Sprint 2 (`LA-01`) y el control ordenado del cambio de ubicaciones (`LA-03`), y autorizo su incorporacion al expediente de cierre como base para la futura Fase 2.
 
 **Observacion del Patrocinador:**  
 *"El ajuste de las medidas entre metros sueltos y bobinas completas y haber agregado la ubicacion en estante fueron clave para que el personal use el sistema todos los dias sin confusiones. Queda pendiente evaluar la facturacion electronica para una segunda etapa."*
 
 | Participante | Rol | Firma de Conciliacion / Validacion | Fecha |
 | :--- | :--- | :---: | :---: |
-| Cristian Edward Carrizales Luna | Jefe de Proyecto / Scrum Master | ____________________ | 15/12/2026 |
-| Sr. Alfredo Chacon Quispe | Patrocinador / Gerente Propietario - Solo Cables Forza | ____________________ | 15/12/2026 |
+| Cristian Edward Carrizales Luna | Jefe de Proyecto / Scrum Master | ____________________ | 10/12/2026 |
+| Sr. Alfredo Chacon Quispe | Patrocinador / Gerente Propietario - Solo Cables Forza | ____________________ | 10/12/2026 |

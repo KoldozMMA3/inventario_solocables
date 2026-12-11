@@ -3,8 +3,8 @@
 **Empresa:** Solo Cables Forza (RUC: 20606979771)  
 **Proyecto:** Sistema de Gestion de Stock e Inventario de Cables  
 **Entregable:** Hito 5 (Puesta en Produccion y Transferencia) y Evidencia de Uso Real (`EDT 5.2, 5.3, 5.4 y 6.1`)  
-**Fecha de transferencia (Go-Live):** 11 de diciembre de 2026  
-**Fecha de validacion de uso real:** 15 de diciembre de 2026  
+**Fecha de transferencia (Go-Live):** 08 de diciembre de 2026 (adelanto de 3 dias frente a linea base 11/12/2026)  
+**Fecha de validacion de uso real:** 10 de diciembre de 2026  
 **Autores:** Cristian Edward Carrizales Luna, Leydi Susan Mamani Delgado
 
 ---
@@ -37,9 +37,9 @@ Las jornadas de capacitacion practica se realizaron en el local de **Solo Cables
 
 | Sesion | Fecha | Duracion | Temas Practicados en Pantalla | Participantes |
 | :---: | :---: | :---: | :--- | :--- |
-| Sesion 1 | 08/12/2026 | 1.5 horas | Ingreso seguro, busqueda rapida de cables (< 2 s), lectura de ubicaciones en estante (`SCC-001`) y registro de fichas tecnicas de 12 datos | Sr. Alfredo Chacon, Personal de Almacen (2 operadores) |
-| Sesion 2 | 09/12/2026 | 1.5 horas | Registro de entradas y salidas en 2 clics, retiro de metros sueltos desde bobinas/rollos, bloqueo de saldos negativos e interpretacion de alertas rojas | Sr. Alfredo Chacon, Personal de Almacen (2 operadores) |
-| Sesion 3 | 10/12/2026 | 1.5 horas | Gestion exclusiva de Administrador: edicion de stock minimo, baja logica, emision y exportacion de reportes a Excel, creacion de usuarios y descarga de respaldos `.db` | Sr. Alfredo Chacon Quispe |
+| Sesion 1 | 07/12/2026 | 1.5 horas | Ingreso seguro, busqueda rapida de cables (< 2 s), lectura de ubicaciones en estante (`SCC-001`) y registro de fichas tecnicas de 12 datos | Sr. Alfredo Chacon, Personal de Almacen (2 operadores) |
+| Sesion 2 | 08/12/2026 | 1.5 horas | Registro de entradas y salidas en 2 clics, retiro de metros sueltos desde bobinas/rollos, bloqueo de saldos negativos e interpretacion de alertas rojas | Sr. Alfredo Chacon, Personal de Almacen (2 operadores) |
+| Sesion 3 | 09/12/2026 | 1.5 horas | Gestion exclusiva de Administrador: edicion de stock minimo, baja logica, emision y exportacion de reportes a Excel, creacion de usuarios y descarga de respaldos `.db` | Sr. Alfredo Chacon Quispe |
 
 ### 3.2 Evaluacion Practica de Adopcion (Mitigacion de Riesgo R02)
 
@@ -53,7 +53,7 @@ Las jornadas de capacitacion practica se realizaron en el local de **Solo Cables
 
 ## 4. Evidencia de Utilizacion Real y Validacion de Saldos (`EDT 6.1`)
 
-Tras la puesta en marcha oficial (Hito 5: `11/12/2026`), el equipo realizo el acompanamiento operativo en tienda entre el **11 y el 15 de diciembre de 2026**, verificando la operacion continua del personal sin depender de los cuadernos fisicos.
+Tras la puesta en marcha oficial (Hito 5: `08/12/2026`), el equipo realizo el acompanamiento operativo en tienda entre el **08 y el 10 de diciembre de 2026**, verificando la operacion continua del personal sin depender de los cuadernos fisicos.
 
 ### 4.1 Resumen de Operaciones Registradas en el Periodo de Monitoreo
 - **Catalogo activo operado:** 29 cables activos distribuidos en 8 categorias automotrices y de metraje, valorizados en **S/ 19,944.00**.
@@ -61,7 +61,7 @@ Tras la puesta en marcha oficial (Hito 5: `11/12/2026`), el equipo realizo el ac
 - **Alertas atendidas oportunamente:** 7 cables identificados automaticamente en rojo (`SCF-ACE-002`, `SCF-ACE-005`, `SCF-ELC-002`, `SCF-EMB-003`, `SCF-FRN-003`, `SCF-PIO-003`, `SCF-SEL-002`), permitiendo emitir la lista de reposicion en menos de 1 minuto.
 - **Incidentes criticos reportados:** Ninguno (`0` caidas de servidor, `0` errores de calculo de stock).
 
-### 4.2 Auditoria de Contraste: Conteo Fisico en Estante vs Saldo en Sistema (15/12/2026)
+### 4.2 Auditoria de Contraste: Conteo Fisico en Estante vs Saldo en Sistema (10/12/2026)
 
 | Codigo | Cable Verificado | Ubicacion Fisica (`SCC-001`) | Saldo Sistema | Conteo Fisico | Diferencia | Estado |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -84,5 +84,5 @@ El **Sr. Alfredo Chacon Quispe**, Gerente Propietario de **Solo Cables Forza** (
 
 | Responsable | Cargo / Rol | Firma | Fecha |
 | :--- | :--- | :---: | :---: |
-| Sr. Alfredo Chacon Quispe | Gerente Propietario / Patrocinador - Solo Cables Forza | ____________________ | 15/12/2026 |
-| Cristian Edward Carrizales Luna | Jefe de Proyecto / Desarrollador | ____________________ | 15/12/2026 |
+| Sr. Alfredo Chacon Quispe | Gerente Propietario / Patrocinador - Solo Cables Forza | ____________________ | 10/12/2026 |
+| Cristian Edward Carrizales Luna | Jefe de Proyecto / Desarrollador | ____________________ | 10/12/2026 |

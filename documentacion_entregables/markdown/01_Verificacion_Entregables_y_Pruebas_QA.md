@@ -3,7 +3,7 @@
 **Empresa:** Solo Cables Forza (RUC: 20606979771)  
 **Proyecto:** Sistema de Gestion de Stock e Inventario de Cables  
 **Entregable:** Hito 4 (Control de Calidad) y Verificacion Integral de Entregables del Acta de Constitucion  
-**Fecha de emision:** 01 de diciembre de 2026 (Actualizacion de cierre: 15 de diciembre de 2026)  
+**Fecha de emision:** 01 de diciembre de 2026 (Actualizacion de cierre anticipado: 10 de diciembre de 2026)  
 **Version:** 1.0 Final  
 **Autores:** Cristian Edward Carrizales Luna (Jefe de Proyecto / Auditor), Leydi Susan Mamani Delgado (Analista / Desarrolladora / QA)  
 **Aprobador:** Sr. Alfredo Chacon Quispe (Cliente / Patrocinador)
@@ -24,8 +24,8 @@ Este informe respalda la verificacion formal de todos los objetivos, modulos, re
 | 2.0 / Hito 2 | Diseno del sistema | Modelo Entidad-Relacion, arquitectura web, esquema de backups y prototipos de interfaz | 07/10/2026 | 07/10/2026 | `database/schema.sql`, `06_Documento_Arquitectura_y_Base_de_Datos` | Validado |
 | 3.0 / Hito 3 | Desarrollo de modulos (Sprints 1, 2 y 3 + SCC-001) | Version Alpha integrada (Modulos de Inventario, Movimientos y Administracion) en GitHub | 21/11/2026 | 21/11/2026 | Repositorio `inventario_solocables`, etiqueta `v0.9.0-alpha`, tablero ClickUp | Validado |
 | 4.0 / Hito 4 | Pruebas y control de calidad | Matriz de pruebas ejecutadas, pruebas de usabilidad y bugs criticos resueltos | 01/12/2026 | 01/12/2026 | Suite `tests/sistema.test.js` (9/9 aprobadas) y seccion 4 de este informe | Validado |
-| 5.0 / Hito 5 | Implementacion y despliegue | Sistema activo, catalogo depurado cargado (30 items), respaldos y capacitacion | 11/12/2026 | 11/12/2026 | Etiqueta `v1.0.0`, `data/plantilla_catalogo_forza.csv`, `02_Acta_Transferencia_y_Capacitacion` | Validado |
-| 6.0 / Hito 6 | Revision y cierre | Monitoreo inicial, validacion de saldos reales y Acta de Cierre firmada | 16/12/2026 | 16/12/2026 | `04_Informe_Final_de_Cierre`, `05_Acta_de_Cierre_del_Proyecto` | Validado |
+| 5.0 / Hito 5 | Implementacion y despliegue | Sistema activo, catalogo depurado cargado (30 items), respaldos y capacitacion | 11/12/2026 | 08/12/2026 (Adelanto 3 d) | Etiqueta `v1.0.0`, `data/plantilla_catalogo_forza.csv`, `02_Acta_Transferencia_y_Capacitacion` | Validado |
+| 6.0 / Hito 6 | Revision y cierre | Monitoreo inicial, validacion de saldos reales y Acta de Cierre firmada | 16/12/2026 | 10/12/2026 (Adelanto 6 d) | `04_Informe_Final_de_Cierre`, `05_Acta_de_Cierre_del_Proyecto` | Validado |
 
 ---
 
@@ -109,4 +109,4 @@ Ejecutada con el motor nativo de pruebas de Node.js (`tests/sistema.test.js`) so
 | Responsable | Cargo / Rol | Firma | Fecha |
 | :--- | :--- | :---: | :---: |
 | Cristian Edward Carrizales Luna | Jefe de Proyecto / Auditor QA | ____________________ | 01/12/2026 |
-| Sr. Alfredo Chacon Quispe | Cliente / Patrocinador - Solo Cables Forza | ____________________ | 15/12/2026 |
+| Sr. Alfredo Chacon Quispe | Cliente / Patrocinador - Solo Cables Forza | ____________________ | 10/12/2026 |

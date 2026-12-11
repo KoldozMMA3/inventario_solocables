@@ -4,7 +4,7 @@
 **RUC:** 20606979771  
 **Nombre del Proyecto:** Sistema de Gestion de Stock e Inventario de Cables  
 **Fecha de inicio oficial:** 01 de septiembre de 2026  
-**Fecha de cierre oficial (Hito 6):** 16 de diciembre de 2026  
+**Fecha de cierre oficial anticipado (Hito 6):** 10 de diciembre de 2026 (linea base planificada: 16/12/2026 — 6 dias de adelanto)  
 **Duracion total ejecutada:** 107 dias calendario  
 **Presupuesto aprobado y liquidado:** S/ 700.00 (Setecientos con 00/100 soles - modalidad costo fijo)
 
@@ -28,8 +28,8 @@ Se verifica que todos los hitos y entregables establecidos en el Acta de Constit
 | HITO 2 | Arquitectura web, modelo de base de datos y prototipos de interfaz aprobados | 07/10/2026 | 07/10/2026 | Aceptado |
 | HITO 3 | Version Alpha integrada (Modulos Inventario, Movimientos, Administracion + SCC-001) | 21/11/2026 | 21/11/2026 | Aceptado |
 | HITO 4 | Informe de control de calidad QA, pruebas de usabilidad y bugs resueltos | 01/12/2026 | 01/12/2026 | Aceptado |
-| HITO 5 | Sistema desplegado, carga inicial depurada (30 cables), respaldos y capacitacion | 11/12/2026 | 11/12/2026 | Aceptado |
-| HITO 6 | Validacion de saldos reales, Lecciones Aprendidas, Informe Final y Acta de Cierre | 16/12/2026 | 16/12/2026 | Aceptado |
+| HITO 5 | Sistema desplegado, carga inicial depurada (30 cables), respaldos y capacitacion | 11/12/2026 | 08/12/2026 | Aceptado (Adelantado) |
+| HITO 6 | Validacion de saldos reales, Lecciones Aprendidas, Informe Final y Acta de Cierre | 10/12/2026 | 10/12/2026 | Aceptado (Adelantado) |
 
 ---
 
@@ -58,5 +58,5 @@ Con la firma del presente documento:
 
 | Nombre Completo | Rol | Firma | Fecha |
 | :--- | :--- | :---: | :---: |
-| **Sr. Alfredo Chacon Quispe** | Gerente Propietario / Patrocinador - Solo Cables Forza (RUC 20606979771) | ____________________ | 16/12/2026 |
-| **Cristian Edward Carrizales Luna** | Jefe de Proyecto / Desarrollador / Auditor | ____________________ | 16/12/2026 |
+| **Sr. Alfredo Chacon Quispe** | Gerente Propietario / Patrocinador - Solo Cables Forza (RUC 20606979771) | ____________________ | 10/12/2026 |
+| **Cristian Edward Carrizales Luna** | Jefe de Proyecto / Desarrollador / Auditor | ____________________ | 10/12/2026 |

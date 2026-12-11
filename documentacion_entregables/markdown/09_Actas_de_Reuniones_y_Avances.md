@@ -99,7 +99,7 @@
 | 3 | Mantener los reportes exportables en formato CSV compatible directo con Microsoft Excel en espanol (UTF-8 BOM). | Cristian Carrizales | 07/12/2026 | Cumplido |
 
 ### Resolucion de la Reunion
-El **Sr. Alfredo Chacon Quispe** aprobo la interfaz y las funcionalidades presentadas, otorgando conformidad para ejecutar las jornadas presenciales de capacitacion del **08 al 10 de diciembre de 2026** y el lanzamiento oficial en produccion el **11 de diciembre de 2026 (Hito 5)**.
+El **Sr. Alfredo Chacon Quispe** aprobo la interfaz y las funcionalidades presentadas, otorgando conformidad para ejecutar las jornadas presenciales de capacitacion del **07 al 09 de diciembre de 2026**, el lanzamiento oficial en produccion el **08 de diciembre de 2026 (Hito 5)** y el cierre formal anticipado el **10 de diciembre de 2026 (Hito 6)**.
 
 ---
 

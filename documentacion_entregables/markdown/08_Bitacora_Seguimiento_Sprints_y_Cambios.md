@@ -3,7 +3,7 @@
 **Empresa:** Solo Cables Forza (RUC: 20606979771)  
 **Proyecto:** Sistema de Gestion de Stock e Inventario de Cables  
 **Procesos PMBOK:** Dirigir y Gestionar el Trabajo (Proceso 3), Monitorear y Controlar el Trabajo (Proceso 5) y Control Integrado de Cambios (Proceso 6)  
-**Periodo cubierto:** 08 de octubre de 2026 al 11 de diciembre de 2026  
+**Periodo cubierto:** 08 de octubre de 2026 al 10 de diciembre de 2026  
 **Autores:** Cristian Edward Carrizales Luna (Scrum Master / Jefe de Proyecto), Leydi Susan Mamani Delgado (Desarrolladora)
 
 ---
@@ -34,10 +34,10 @@ Durante la fase de construccion, pruebas e implementacion se aplico Scrum con ca
 - **Ramas integradas:** `feature/sprint3-administracion` y `feature/scc-001-ubicacion` -> `develop` -> etiqueta `v0.9.0-alpha` (`Hito 3: 21/11/2026`).
 - **Acta resumida de Sprint Review (`20/11/2026`):** El Sr. Alfredo Chacon valido el acceso separado para Operador y Administrador, la exportacion de reportes y la nueva columna de ubicacion fisica en estante/pasillo.
 
-### Sprint 4: Pruebas Integrales QA, Carga Inicial y Go-Live (`22/11/2026` - `11/12/2026`)
+### Sprint 4: Pruebas Integrales QA, Carga Inicial y Go-Live (`22/11/2026` - `08/12/2026`)
 - **Meta del Sprint:** Ejecutar pruebas integrales de calidad y usabilidad, depurar el catalogo real en CSV, activar respaldos automaticos y capacitar al personal.
 - **Historias completadas:** `HU-12` (3 SP), `HU-13` (5 SP) -> **8 / 8 SP (100%)**.
-- **Ramas integradas:** `feature/sprint4-qa-pruebas` (`Hito 4: 01/12/2026`) y `feature/sprint4-despliegue-backups` -> fusion a `main` y etiqueta `v1.0.0` (`Hito 5: 11/12/2026`).
+- **Ramas integradas:** `feature/sprint4-qa-pruebas` (`Hito 4: 01/12/2026`) y `feature/sprint4-despliegue-backups` -> fusion a `main` y etiqueta `v1.0.0` (`Hito 5: 08/12/2026`, adelanto de 3 dias).
 
 ---
 
@@ -61,4 +61,4 @@ Durante la fase de construccion, pruebas e implementacion se aplico Scrum con ca
 
 | Responsable | Rol | Firma | Fecha |
 | :--- | :--- | :---: | :---: |
-| Cristian Edward Carrizales Luna | Jefe de Proyecto / Scrum Master | ____________________ | 11/12/2026 |
+| Cristian Edward Carrizales Luna | Jefe de Proyecto / Scrum Master | ____________________ | 10/12/2026 |
